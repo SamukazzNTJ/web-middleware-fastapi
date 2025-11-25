@@ -1,0 +1,5 @@
+<Cadastro>
+    <Nome>João Silva</Nome>
+    <Email>joao.silva@example.com</Email>
+    <CPF>...BASE64_DO_CPF_CRIPTOGRAFADO...</CPF>
+</Cadastro>
