@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Middleware Web Service - FastAPI (Exemplo para exercício)
 
 Referência do enunciado: ver arquivo ExercicioWebServiceCriptografia.pdf. :contentReference[oaicite:1]{index=1}
@@ -56,3 +57,7 @@ GET /api/clientes/{id}
 - Print do Postman mostrando a **requisição GET /api/clientes/{id}**.
 - Print da resposta JSON do GET.
 - (Opcional) Print do código ou terminal mostrando o servidor rodando.
+=======
+# web-middleware-fastapi
+middleware
+>>>>>>> 56edd0eecbbfde9c1fdfc37fd6491b41b9933dae
